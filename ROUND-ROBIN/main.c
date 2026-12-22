@@ -1,5 +1,4 @@
 //NAMA  : DEOVIE LENTERA H.
-//NIM   : 18320037
 
 #include <stdio.h>
 #include <stdlib.h>
